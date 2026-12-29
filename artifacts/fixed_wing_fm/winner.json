@@ -1,0 +1,13 @@
+{
+  "epoch": 14,
+  "model": "46423d6fe6c558cd113dbcfed5ff8a2fcd2129908cfd82719cb2cd1fe291a5bf",
+  "dense": 7,
+  "planned": 7,
+  "feasible100": 7,
+  "mean_time": 1.4726588250487112,
+  "endpoint": 0.9989840839823908,
+  "local_rate": 1.0,
+  "hit_15": 1.0,
+  "hit_28": 1.0,
+  "hit_40": 1.0
+}

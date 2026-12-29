@@ -1,0 +1,12 @@
+{
+  "layout_sha256": "f03e5fa2ea0366d6c3eb1f3bd5c72be542804fe0b55293267e6bff79dca89144",
+  "period_s": [
+    36.0,
+    53.274,
+    40.0
+  ],
+  "target": 2,
+  "crossing_time_s": 22.521072306046246,
+  "crossing_y_m": -8.228878443649307,
+  "rule": "First outbound x-center crossing reachable within the motion amplitude. Nearest period without increasing peak speed, rounded to 1 ms. No online outcome used."
+}

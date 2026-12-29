@@ -1,0 +1,5226 @@
+{
+  "validation": [
+    {
+      "split": "validation",
+      "index": 0,
+      "seed": 810000,
+      "n": 600,
+      "sha256": "f0e2ee1460108b4c3b80144c6d09a3ce7960d137a663b880a3a8bd3d5702563c",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 315,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 320,
+          "passed": 71,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 52,
+          "retained": 40
+        }
+      },
+      "seconds": 81.41967099998146,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.33159005178247636,
+      "path": "validation\\0000\\expert.npz"
+    },
+    {
+      "split": "validation",
+      "index": 1,
+      "seed": 810001,
+      "n": 600,
+      "sha256": "7ee67cc0784f47cb64f67e6eb09a08b0e0bc36bb0a22b5e55b3fbbe8bca0f067",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 512,
+          "passed": 327,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 66,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 46,
+          "retained": 40
+        }
+      },
+      "seconds": 63.38570400001481,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3373642621872213,
+      "path": "validation\\0001\\expert.npz"
+    },
+    {
+      "split": "validation",
+      "index": 2,
+      "seed": 810002,
+      "n": 600,
+      "sha256": "a6d35b73515750ba08bea581fcb3c25ad000147145a4dd9f7b5eb4649cec3b9e",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 317,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 224,
+          "passed": 62,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 50,
+          "retained": 40
+        }
+      },
+      "seconds": 58.68799939984456,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3214198457925939,
+      "path": "validation\\0002\\expert.npz"
+    },
+    {
+      "split": "validation",
+      "index": 3,
+      "seed": 810003,
+      "n": 600,
+      "sha256": "ce8caffff10fa8121b69f7fde2250e5aedd2e9be7b84f71d899913efa5b6a37b",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 319,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 320,
+          "passed": 71,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 50,
+          "retained": 40
+        }
+      },
+      "seconds": 70.37266029999591,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3461197294997578,
+      "path": "validation\\0003\\expert.npz"
+    },
+    {
+      "split": "validation",
+      "index": 4,
+      "seed": 810004,
+      "n": 600,
+      "sha256": "32bb46309d257ef1e76d8f1b3cd2ede16b85d65e4f04d8c3ff876585e1d09aca",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 314,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 352,
+          "passed": 69,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 128,
+          "passed": 64,
+          "retained": 40
+        }
+      },
+      "seconds": 77.5464068998117,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3501422429864668,
+      "path": "validation\\0004\\expert.npz"
+    },
+    {
+      "split": "validation",
+      "index": 5,
+      "seed": 810005,
+      "n": 600,
+      "sha256": "724eccd2a70146f54628f52bcfe17bd078050d5da42a9670dca451eee615fe5d",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 315,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 65,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 53,
+          "retained": 40
+        }
+      },
+      "seconds": 66.38721860013902,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3565913247777131,
+      "path": "validation\\0005\\expert.npz"
+    }
+  ],
+  "train": [
+    {
+      "split": "train",
+      "index": 0,
+      "seed": 710000,
+      "n": 600,
+      "sha256": "d9f1b55444836ea7adcea6d01094939aa68b4f164969dbd512664f2c90fc8345",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 512,
+          "passed": 318,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 69,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 48,
+          "retained": 40
+        }
+      },
+      "seconds": 67.96539149992168,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.31079617096826917,
+      "path": "train\\0000\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 1,
+      "seed": 710001,
+      "n": 600,
+      "sha256": "bb64809cfc87a0f0cdd6fd390eca242582dbe47055704db443fe7906fb2998fb",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 316,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 66,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 128,
+          "passed": 65,
+          "retained": 40
+        }
+      },
+      "seconds": 66.52515970007516,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3382155004760474,
+      "path": "train\\0001\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 2,
+      "seed": 710002,
+      "n": 600,
+      "sha256": "09ab702982545f04b70415bdbade6b3a2c376e79fcadd52766a7645513e64bd5",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 512,
+          "passed": 320,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 320,
+          "passed": 75,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 56,
+          "retained": 40
+        }
+      },
+      "seconds": 71.72428329987451,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3341015984618436,
+      "path": "train\\0002\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 3,
+      "seed": 710003,
+      "n": 600,
+      "sha256": "2ed0b0e799fde439040947eb08019c7d8671fc3c5d785aab48f207e4cc460f72",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 317,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 62,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 128,
+          "passed": 65,
+          "retained": 40
+        }
+      },
+      "seconds": 70.89417489990592,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.32220818009641883,
+      "path": "train\\0003\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 4,
+      "seed": 710004,
+      "n": 600,
+      "sha256": "b52def71593c6b0e347109140b6adae4cfbcc13c109bd0a1d4dbd3c93b34ac27",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 316,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 70,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 128,
+          "passed": 64,
+          "retained": 40
+        }
+      },
+      "seconds": 66.02630989998579,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3484010862529011,
+      "path": "train\\0004\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 5,
+      "seed": 710005,
+      "n": 600,
+      "sha256": "bdb86da200a3dc761f73c3a3faf5474ebed7925f89e71896d6a2611d522d8a6f",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 448,
+          "passed": 310,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 67,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 128,
+          "passed": 57,
+          "retained": 40
+        }
+      },
+      "seconds": 73.80208779987879,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3610890490308613,
+      "path": "train\\0005\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 6,
+      "seed": 710006,
+      "n": 600,
+      "sha256": "c5e8938553e47753bd67a217212220a557f43cc52abe6334dd27a9083181e41f",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 317,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 66,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 54,
+          "retained": 40
+        }
+      },
+      "seconds": 67.61495560011826,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.35736951896706426,
+      "path": "train\\0006\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 7,
+      "seed": 710007,
+      "n": 600,
+      "sha256": "94eed77b9fa378b0f651e701b83ff4783328b47138667722d89581a3412fe1fc",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 512,
+          "passed": 323,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 68,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 52,
+          "retained": 40
+        }
+      },
+      "seconds": 68.20069099985994,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3571950352813812,
+      "path": "train\\0007\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 8,
+      "seed": 710008,
+      "n": 600,
+      "sha256": "783ecd25f3b92689eb33bdaf6f1881441c7f133f9a5a86923141cf7d5a7c7862",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 318,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 60,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 53,
+          "retained": 40
+        }
+      },
+      "seconds": 66.03989730007015,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3520810420974338,
+      "path": "train\\0008\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 9,
+      "seed": 710009,
+      "n": 600,
+      "sha256": "56bde4230400910b643bae526822d5d888b742b8b3bec4cc8ada838b483998bd",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 512,
+          "passed": 327,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 66,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 128,
+          "passed": 66,
+          "retained": 40
+        }
+      },
+      "seconds": 70.12959749996662,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.33154776161205207,
+      "path": "train\\0009\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 10,
+      "seed": 710010,
+      "n": 600,
+      "sha256": "dfd177233c14e171464a1d75d3c223f7d1e31825dc50ea876fd9b29426c97cae",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 321,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 65,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 49,
+          "retained": 40
+        }
+      },
+      "seconds": 78.55755059979856,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3355747817653569,
+      "path": "train\\0010\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 11,
+      "seed": 710011,
+      "n": 600,
+      "sha256": "342072cffaf13eb87934052eefd306f5ce7aae1fa1359e581b49c49b6640c362",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 322,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 67,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 46,
+          "retained": 40
+        }
+      },
+      "seconds": 78.40986150014214,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.35165167210904635,
+      "path": "train\\0011\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 12,
+      "seed": 710012,
+      "n": 600,
+      "sha256": "6cdbe60698cb4ce904d33107b6c36b4f5ea1f80899f565c066096be063af6877",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 327,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 224,
+          "passed": 63,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 128,
+          "passed": 66,
+          "retained": 40
+        }
+      },
+      "seconds": 74.85955019993708,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3418930420002383,
+      "path": "train\\0012\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 13,
+      "seed": 710013,
+      "n": 600,
+      "sha256": "adefe1fa829ad364b4707cc69f412b77d3f5d2a9576538777864adc7e08d4a23",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 512,
+          "passed": 326,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 63,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 50,
+          "retained": 40
+        }
+      },
+      "seconds": 75.72556769987568,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.326449442867685,
+      "path": "train\\0013\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 14,
+      "seed": 710014,
+      "n": 600,
+      "sha256": "7dfb7d6937cca8ecae8f4fd029961d68ca77455c5e49cb8762a4c683786cff88",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 512,
+          "passed": 324,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 70,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 56,
+          "retained": 40
+        }
+      },
+      "seconds": 75.54151190002449,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.336107083235163,
+      "path": "train\\0014\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 15,
+      "seed": 710015,
+      "n": 600,
+      "sha256": "547380f65f25e297567f5c80982b3cc65787115ba668f2585112b70d9c1c7428",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 314,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 61,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 46,
+          "retained": 40
+        }
+      },
+      "seconds": 73.80510760005563,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.35075780139194085,
+      "path": "train\\0015\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 16,
+      "seed": 710016,
+      "n": 600,
+      "sha256": "a2a62a12d5298966447951794252f3f4dcd705a2902012ca0622fa03ccdd34c9",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 512,
+          "passed": 321,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 320,
+          "passed": 69,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 54,
+          "retained": 40
+        }
+      },
+      "seconds": 84.9853992999997,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3830595490902086,
+      "path": "train\\0016\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 17,
+      "seed": 710017,
+      "n": 600,
+      "sha256": "1b00f027dc6112a56330adf03acf63ef0c1278478ce29629bedc1af768ba1e69",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 327,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 224,
+          "passed": 68,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 128,
+          "passed": 60,
+          "retained": 40
+        }
+      },
+      "seconds": 74.09283330012113,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3489762604365862,
+      "path": "train\\0017\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 18,
+      "seed": 710018,
+      "n": 600,
+      "sha256": "5e0ed7e5b375fdbcef7ea57520ad7525f8491c17d4feba2d127501a12fe38385",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 321,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 67,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 55,
+          "retained": 40
+        }
+      },
+      "seconds": 74.53011090005748,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.34285437592860696,
+      "path": "train\\0018\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 19,
+      "seed": 710019,
+      "n": 600,
+      "sha256": "6f9fd5fd5ff4f0b1a7eadb224f0b70d16d9420d1ccba189eb16a1dfa1de6773d",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 448,
+          "passed": 323,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 63,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 42,
+          "retained": 40
+        }
+      },
+      "seconds": 72.40528959990479,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3630657580289073,
+      "path": "train\\0019\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 20,
+      "seed": 710020,
+      "n": 600,
+      "sha256": "dbe69c7b8703a305324f87729c05230b7ed936656e34beb497c513baa6413b6a",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 318,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 66,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 46,
+          "retained": 40
+        }
+      },
+      "seconds": 74.09039369993843,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.33603618462845025,
+      "path": "train\\0020\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 21,
+      "seed": 710021,
+      "n": 600,
+      "sha256": "eb5976db0a6701f18ad6c33b4c424178ed52b59a96e845ccd115212c61d331ec",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 319,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 75,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 50,
+          "retained": 40
+        }
+      },
+      "seconds": 73.94097759993747,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.36049347527783854,
+      "path": "train\\0021\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 22,
+      "seed": 710022,
+      "n": 600,
+      "sha256": "2f3b0180dbf3a2056861ceeb6270282c3d9818f00a8a073f10d60dca7ca60731",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 313,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 61,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 51,
+          "retained": 40
+        }
+      },
+      "seconds": 78.05761920008808,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3424249912947764,
+      "path": "train\\0022\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 23,
+      "seed": 710023,
+      "n": 600,
+      "sha256": "2abd39e8dd929699348a4eb7f22eb940b82d9276afacb117ae8121271825098f",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 316,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 67,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 49,
+          "retained": 40
+        }
+      },
+      "seconds": 74.42638970003463,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3505532375781015,
+      "path": "train\\0023\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 24,
+      "seed": 710024,
+      "n": 600,
+      "sha256": "37505bf6442bff5cbc27d15aebf43a10d7f7b5231e4d0d259c8762e458fb9072",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 448,
+          "passed": 305,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 224,
+          "passed": 66,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 57,
+          "retained": 40
+        }
+      },
+      "seconds": 67.73575079999864,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.34488588963417816,
+      "path": "train\\0024\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 25,
+      "seed": 710025,
+      "n": 600,
+      "sha256": "5ed61477f9bcc73f4d4dc680c0efbc86fcaefdb72b5c7d7539f5526b0b9ebc88",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 512,
+          "passed": 321,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 71,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 51,
+          "retained": 40
+        }
+      },
+      "seconds": 75.40871649980545,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3387759402680605,
+      "path": "train\\0025\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 26,
+      "seed": 710026,
+      "n": 600,
+      "sha256": "57316d8bc2cc8c731722ca656a8783ca65871b190426f4efb70c1d23a3dfa194",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 512,
+          "passed": 321,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 70,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 47,
+          "retained": 40
+        }
+      },
+      "seconds": 80.77341850008816,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.34821857154130614,
+      "path": "train\\0026\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 27,
+      "seed": 710027,
+      "n": 600,
+      "sha256": "57976bfd74db12026e752229bd3a98f69af80081dd31cbca5b1c3fa430b01def",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 448,
+          "passed": 321,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 71,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 128,
+          "passed": 61,
+          "retained": 40
+        }
+      },
+      "seconds": 77.15082470001653,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3227741422143052,
+      "path": "train\\0027\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 28,
+      "seed": 710028,
+      "n": 600,
+      "sha256": "8692805d134c73f45aa224f2872c3c824dda82737e48fa65a9e8b158dfbb1378",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 448,
+          "passed": 311,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 63,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 50,
+          "retained": 40
+        }
+      },
+      "seconds": 77.36910180002451,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3534758328694975,
+      "path": "train\\0028\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 29,
+      "seed": 710029,
+      "n": 600,
+      "sha256": "d70807f726125c9bc8c7881e5eecffe7b612f24bbe7e9250aabde0feb96a2a5e",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 512,
+          "passed": 324,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 384,
+          "passed": 66,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 49,
+          "retained": 40
+        }
+      },
+      "seconds": 93.344612600049,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.34360878802506356,
+      "path": "train\\0029\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 30,
+      "seed": 710030,
+      "n": 600,
+      "sha256": "e7a3ca7ab4ed6997bc08f555abbee6efe319d84acc24b6f09ca2a9212eea1194",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 448,
+          "passed": 309,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 65,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 57,
+          "retained": 40
+        }
+      },
+      "seconds": 76.59082929999568,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3451982037940939,
+      "path": "train\\0030\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 31,
+      "seed": 710031,
+      "n": 600,
+      "sha256": "110bb489000ef6cb7564a569652b699123d0511e9765698bbae73c051654e867",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 312,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 320,
+          "passed": 74,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 50,
+          "retained": 40
+        }
+      },
+      "seconds": 83.07459400012158,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3522706376680824,
+      "path": "train\\0031\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 32,
+      "seed": 710032,
+      "n": 600,
+      "sha256": "789980e83c4434b2447cdc4a461049413109c04b0d38452d47054d61fcbabe15",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 313,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 68,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 54,
+          "retained": 40
+        }
+      },
+      "seconds": 74.71732970001176,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3474060731033347,
+      "path": "train\\0032\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 33,
+      "seed": 710033,
+      "n": 600,
+      "sha256": "1ebafac8bf34a9af81d2c40ded634cb2c9cad40357e075b6bbbff32e9a305c01",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 319,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 63,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 50,
+          "retained": 40
+        }
+      },
+      "seconds": 79.1340703999158,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3466896300716702,
+      "path": "train\\0033\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 34,
+      "seed": 710034,
+      "n": 600,
+      "sha256": "37079e9f3695e1f7b1c4fad1bb205518363106c67d79bece0d7feec21d248d86",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 325,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 224,
+          "passed": 68,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 55,
+          "retained": 40
+        }
+      },
+      "seconds": 71.04038800019771,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3252235736739688,
+      "path": "train\\0034\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 35,
+      "seed": 710035,
+      "n": 600,
+      "sha256": "f5690ffbe393a11f46f71d558e79e0bda5c4a36b88cd4a7d049007dc09f475bd",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 448,
+          "passed": 304,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 224,
+          "passed": 63,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 46,
+          "retained": 40
+        }
+      },
+      "seconds": 92.15147149981931,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.35683092856358467,
+      "path": "train\\0035\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 36,
+      "seed": 710036,
+      "n": 600,
+      "sha256": "848a0d4c871d71936f847da3ac5bf59197a89194f5da4727165e1c77b5f46c8a",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 316,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 62,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 56,
+          "retained": 40
+        }
+      },
+      "seconds": 112.97046500002034,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.37029219569756455,
+      "path": "train\\0036\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 37,
+      "seed": 710037,
+      "n": 600,
+      "sha256": "751d62b934d875f1bf3d56222b5bfb099a673b839171183b872c78f0df286e87",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 316,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 62,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 128,
+          "passed": 69,
+          "retained": 40
+        }
+      },
+      "seconds": 117.85525409993716,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3273367408956457,
+      "path": "train\\0037\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 38,
+      "seed": 710038,
+      "n": 600,
+      "sha256": "a66ae4a65c6d13d2948cdc1fa43a21213b6e100d6d3babad13e02a94154be8bd",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 320,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 64,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 128,
+          "passed": 71,
+          "retained": 40
+        }
+      },
+      "seconds": 115.43682699999772,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3320304700469781,
+      "path": "train\\0038\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 39,
+      "seed": 710039,
+      "n": 600,
+      "sha256": "abf95c96eb2af4c8535f13a47ea616678e440f627fb85ef3ac12cf8d6f86d181",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 309,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 64,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 44,
+          "retained": 40
+        }
+      },
+      "seconds": 125.16587769985199,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.36130400640541144,
+      "path": "train\\0039\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 40,
+      "seed": 710040,
+      "n": 600,
+      "sha256": "4bd7b7ab4588cbb1e11ff0a35ddc07c5991bcd14786a24c7078e567a89ecf6c4",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 448,
+          "passed": 320,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 66,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 54,
+          "retained": 40
+        }
+      },
+      "seconds": 112.22672909987159,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3416948628859491,
+      "path": "train\\0040\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 41,
+      "seed": 710041,
+      "n": 600,
+      "sha256": "95b588ced849d72fb058c0323a0067058df928de3ad2470776b8fa880df3135e",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 318,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 76,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 54,
+          "retained": 40
+        }
+      },
+      "seconds": 120.0697066001594,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.34353521227217926,
+      "path": "train\\0041\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 42,
+      "seed": 710042,
+      "n": 600,
+      "sha256": "2001105a3315a7d476c618a6641a6260181eaf34911fb415286124fa1f89b1bd",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 322,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 352,
+          "passed": 72,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 57,
+          "retained": 40
+        }
+      },
+      "seconds": 132.04685400007293,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.34135125209057937,
+      "path": "train\\0042\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 43,
+      "seed": 710043,
+      "n": 600,
+      "sha256": "b6a81444c51e594ef77f55cbf472b4de790fbea3f0e589a9df25a7a6f2e4f8a6",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 315,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 72,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 53,
+          "retained": 40
+        }
+      },
+      "seconds": 86.39079299988225,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.33383301536075377,
+      "path": "train\\0043\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 44,
+      "seed": 710044,
+      "n": 600,
+      "sha256": "4aaf290109dd36b7bcfcd74a9d8a8d400e1156da250519049dfe0aaebc3e2231",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 448,
+          "passed": 308,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 66,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 50,
+          "retained": 40
+        }
+      },
+      "seconds": 76.82535309996456,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.34551367587513726,
+      "path": "train\\0044\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 45,
+      "seed": 710045,
+      "n": 600,
+      "sha256": "002fdf659fafed7008db39fb645b964888df38457348aaaf99d8e4180cc27859",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 324,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 66,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 50,
+          "retained": 40
+        }
+      },
+      "seconds": 78.20349800004624,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.36673338819324675,
+      "path": "train\\0045\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 46,
+      "seed": 710046,
+      "n": 600,
+      "sha256": "45a6ba13b3b66a8a47b73e124c7d3c2fa4332547033ac72dea68058c39316c20",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 322,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 61,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 50,
+          "retained": 40
+        }
+      },
+      "seconds": 74.16356309992261,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3617435257831605,
+      "path": "train\\0046\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 47,
+      "seed": 710047,
+      "n": 600,
+      "sha256": "5f536b119a684f1521a71c421402e71c7aee56094751fb0d59c4d343dbb9ad3e",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 512,
+          "passed": 328,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 71,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 50,
+          "retained": 40
+        }
+      },
+      "seconds": 80.09503179998137,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3755193665004827,
+      "path": "train\\0047\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 48,
+      "seed": 710048,
+      "n": 600,
+      "sha256": "f0813285386581f1202eb8dafc562a1e067cc146433c6729cbbd410e9011c20d",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 331,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 65,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 57,
+          "retained": 40
+        }
+      },
+      "seconds": 78.59847059985623,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3369172227928482,
+      "path": "train\\0048\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 49,
+      "seed": 710049,
+      "n": 600,
+      "sha256": "07852b45a16745c07478545f06129d9a0eed39b1638c6c3c4be08c7f8a0a5e7f",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 317,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 320,
+          "passed": 70,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 48,
+          "retained": 40
+        }
+      },
+      "seconds": 82.6703872999642,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3483468031606314,
+      "path": "train\\0049\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 50,
+      "seed": 710050,
+      "n": 600,
+      "sha256": "8e84a9a57ccb1afb6fd94f5b13c774a83256f72fa7e7388284394d92c0998d8e",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 334,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 62,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 128,
+          "passed": 68,
+          "retained": 40
+        }
+      },
+      "seconds": 83.26313069998287,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.33642723954885906,
+      "path": "train\\0050\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 51,
+      "seed": 710051,
+      "n": 600,
+      "sha256": "c004b6c8d1a2c871369865d436bd26bb0f21b14fd9223e183558699260d28f31",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 317,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 64,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 128,
+          "passed": 59,
+          "retained": 40
+        }
+      },
+      "seconds": 78.82371120015159,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.34349139926419203,
+      "path": "train\\0051\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 52,
+      "seed": 710052,
+      "n": 600,
+      "sha256": "09913ca345160be76a9dfe8b4139f518343030d438bfa80c329fbca48e786d9a",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 512,
+          "passed": 315,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 224,
+          "passed": 66,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 51,
+          "retained": 40
+        }
+      },
+      "seconds": 71.18415199988522,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.33702273400386734,
+      "path": "train\\0052\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 53,
+      "seed": 710053,
+      "n": 600,
+      "sha256": "afebc0919f0d31d226c775a6fc7fce82693913dd5f4a91cebbf38b4e33e5d7a2",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 312,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 65,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 56,
+          "retained": 40
+        }
+      },
+      "seconds": 73.77889030007645,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.34267986702237,
+      "path": "train\\0053\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 54,
+      "seed": 710054,
+      "n": 600,
+      "sha256": "c6ee1bbc81ed9d6e9a3a7fb8eeedfdde6691c3a2bba73f4b3a569bba3cc0cd89",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 448,
+          "passed": 326,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 63,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 51,
+          "retained": 40
+        }
+      },
+      "seconds": 72.79418349987827,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.33324935466489836,
+      "path": "train\\0054\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 55,
+      "seed": 710055,
+      "n": 600,
+      "sha256": "c17321aa0d6b5572e636700faec68ef8d87a30b31bea3fb71ee9a093ba0256f5",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 325,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 66,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 47,
+          "retained": 40
+        }
+      },
+      "seconds": 74.0906299999915,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3184584130986238,
+      "path": "train\\0055\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 56,
+      "seed": 710056,
+      "n": 600,
+      "sha256": "40c06a1e9f2c8fee4df0ac87776c6cfd8bc34557708c9770517473841693de19",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 512,
+          "passed": 326,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 68,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 60,
+          "retained": 40
+        }
+      },
+      "seconds": 76.08995650010183,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.34660617375588804,
+      "path": "train\\0056\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 57,
+      "seed": 710057,
+      "n": 600,
+      "sha256": "d917d64a6cd30b92b7477aa650735b47db1a34b0776286b77b67cc7361b34bd6",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 315,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 224,
+          "passed": 68,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 52,
+          "retained": 40
+        }
+      },
+      "seconds": 69.98662029998377,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.35871231104893075,
+      "path": "train\\0057\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 58,
+      "seed": 710058,
+      "n": 600,
+      "sha256": "9d9b86d28467da22e5cfe8582399ff9be87ae99a9b2084447c680efb90e3816c",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 313,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 74,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 128,
+          "passed": 62,
+          "retained": 40
+        }
+      },
+      "seconds": 82.44143459992483,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.34141746488497904,
+      "path": "train\\0058\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 59,
+      "seed": 710059,
+      "n": 600,
+      "sha256": "2ed5b72fe1fd043776fd50338d0e7f73e009d81b99b1e8a232ff7e9a154875b5",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 330,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 65,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 46,
+          "retained": 40
+        }
+      },
+      "seconds": 78.83591310004704,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3555386311976417,
+      "path": "train\\0059\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 60,
+      "seed": 710060,
+      "n": 600,
+      "sha256": "f0b4ca35fb130b6ea1ec29945e1277d6e3ea32d540fadf482a1fcede988492e4",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 512,
+          "passed": 311,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 67,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 50,
+          "retained": 40
+        }
+      },
+      "seconds": 80.26307910005562,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.36692207031180296,
+      "path": "train\\0060\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 61,
+      "seed": 710061,
+      "n": 600,
+      "sha256": "803154abd3d499024d33e2154e00285958dd2ce1da52c01f137022f1f06aa12b",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 321,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 68,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 53,
+          "retained": 40
+        }
+      },
+      "seconds": 73.76312560006045,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.35205391599203417,
+      "path": "train\\0061\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 62,
+      "seed": 710062,
+      "n": 600,
+      "sha256": "600836068b672ca0b5934629b9c37f5f729a80faf9dbfcc066e53b0505d5ccd3",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 322,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 71,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 49,
+          "retained": 40
+        }
+      },
+      "seconds": 77.94196359999478,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.35689619853846677,
+      "path": "train\\0062\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 63,
+      "seed": 710063,
+      "n": 600,
+      "sha256": "2b61b470b571bb49adc3bd0e9eec9e7abdd84f6fc8d36ffc8180a89d15443c32",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 328,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 76,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 56,
+          "retained": 40
+        }
+      },
+      "seconds": 73.95840500015765,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.33335308449306894,
+      "path": "train\\0063\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 64,
+      "seed": 710064,
+      "n": 600,
+      "sha256": "7021849f15b85868fced6922e02bec7598ca017b360fb51c8dc73d753e31d4ed",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 448,
+          "passed": 319,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 68,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 55,
+          "retained": 40
+        }
+      },
+      "seconds": 71.89905890007503,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.35849464858269037,
+      "path": "train\\0064\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 65,
+      "seed": 710065,
+      "n": 600,
+      "sha256": "63523151971b08e5f5a052c13802cd7b88c60d62c52965b4fcfa986ee0caa63f",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 318,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 224,
+          "passed": 71,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 53,
+          "retained": 40
+        }
+      },
+      "seconds": 69.65681460010819,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.33679389776768653,
+      "path": "train\\0065\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 66,
+      "seed": 710066,
+      "n": 600,
+      "sha256": "fd41759374214f87b26194991375b2f9d715499b4a9bd0f9bd171348342fc6cb",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 321,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 77,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 50,
+          "retained": 40
+        }
+      },
+      "seconds": 78.4601052000653,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.350249786575655,
+      "path": "train\\0066\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 67,
+      "seed": 710067,
+      "n": 600,
+      "sha256": "2a95c4d7455e9484f2635aa9a585cf2c4e3a9cb01d429702f62fec255ec46ba5",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 321,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 64,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 54,
+          "retained": 40
+        }
+      },
+      "seconds": 78.44594500004314,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3750949225333566,
+      "path": "train\\0067\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 68,
+      "seed": 710068,
+      "n": 600,
+      "sha256": "d150a996e9271b365445e24e9d4357c10687250bfc74c56581392b2e1563c3b6",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 512,
+          "passed": 323,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 64,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 50,
+          "retained": 40
+        }
+      },
+      "seconds": 80.10575380013324,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.33466085835948295,
+      "path": "train\\0068\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 69,
+      "seed": 710069,
+      "n": 600,
+      "sha256": "ac893feee8466a0c62cab46adcfdbc2bcee6dff483e4246a9a337e98267d4e65",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 310,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 65,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 47,
+          "retained": 40
+        }
+      },
+      "seconds": 78.34270230005495,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.33681084959069585,
+      "path": "train\\0069\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 70,
+      "seed": 710070,
+      "n": 600,
+      "sha256": "c33de6033d76c370f3fcc4ca337f29c1142c144b8f20dd966bf73cf881917298",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 336,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 64,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 49,
+          "retained": 40
+        }
+      },
+      "seconds": 73.49057469982654,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.36388147007201427,
+      "path": "train\\0070\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 71,
+      "seed": 710071,
+      "n": 600,
+      "sha256": "f6037e72369fa2f96f9033befb57b74ef8e72fb5c68808be80bfbac50e0b5aa5",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 319,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 72,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 52,
+          "retained": 40
+        }
+      },
+      "seconds": 74.37504219985567,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3413664474182973,
+      "path": "train\\0071\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 72,
+      "seed": 710072,
+      "n": 600,
+      "sha256": "778f67f870ee4618ebd2b641a150009d680f29b7f21aa4735bc3551ae67dd97c",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 312,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 68,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 128,
+          "passed": 64,
+          "retained": 40
+        }
+      },
+      "seconds": 82.43782040011138,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.35381320123100685,
+      "path": "train\\0072\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 73,
+      "seed": 710073,
+      "n": 600,
+      "sha256": "d50ad17730293b458ab5a7cd923f6a38e0504238d3d7b628ad577388473f6eed",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 308,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 65,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 52,
+          "retained": 40
+        }
+      },
+      "seconds": 74.13543029990979,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.35833154883308443,
+      "path": "train\\0073\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 74,
+      "seed": 710074,
+      "n": 600,
+      "sha256": "6d996b6396bfab0ada7d12bee1c120cf558641cce0b64ed0a8244216cee2e746",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 322,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 64,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 128,
+          "passed": 58,
+          "retained": 40
+        }
+      },
+      "seconds": 82.7313307998702,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.35761147236559776,
+      "path": "train\\0074\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 75,
+      "seed": 710075,
+      "n": 600,
+      "sha256": "6c7734b97efbbba0a8e341b805360b1a4cbb125ee6ad5b64195487da39d59422",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 321,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 73,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 128,
+          "passed": 65,
+          "retained": 40
+        }
+      },
+      "seconds": 82.82559280004352,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3252991416499105,
+      "path": "train\\0075\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 76,
+      "seed": 710076,
+      "n": 600,
+      "sha256": "e5f23a7fc9f77e0d670bc84975129f78850c4cb11d7f7ed833695c2e717856aa",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 448,
+          "passed": 314,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 224,
+          "passed": 67,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 46,
+          "retained": 40
+        }
+      },
+      "seconds": 68.17954790010117,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.343472779857435,
+      "path": "train\\0076\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 77,
+      "seed": 710077,
+      "n": 600,
+      "sha256": "6aa6f5a40a61519a46f5f2ce0b38a21fc5a268aafd71a996df9185c3facd7807",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 325,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 65,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 51,
+          "retained": 40
+        }
+      },
+      "seconds": 74.07143660006113,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3381557096413101,
+      "path": "train\\0077\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 78,
+      "seed": 710078,
+      "n": 600,
+      "sha256": "5764c1a675ee984e1a5d56b260ee0dfff8b836d11399742259adfcfaf754f333",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 544,
+          "passed": 323,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 63,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 54,
+          "retained": 40
+        }
+      },
+      "seconds": 77.25102490000427,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3450922911329078,
+      "path": "train\\0078\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 79,
+      "seed": 710079,
+      "n": 600,
+      "sha256": "59d73d6030c2f0eaadfe67d992829ffe47350179bd1816985f4019295e1af5a6",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 315,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 62,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 55,
+          "retained": 40
+        }
+      },
+      "seconds": 73.98636090010405,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3513607959188258,
+      "path": "train\\0079\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 80,
+      "seed": 710080,
+      "n": 600,
+      "sha256": "f440c9038a6ee663f242749b5e96bfe556f00d1ae9abe5a238e252c34e158649",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 326,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 67,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 53,
+          "retained": 40
+        }
+      },
+      "seconds": 74.03954740008339,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3128831925005727,
+      "path": "train\\0080\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 81,
+      "seed": 710081,
+      "n": 600,
+      "sha256": "09f13d46af3baf8336f8069a2c91cf538b7ecadc24a0291528a19b493adb5768",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 319,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 70,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 49,
+          "retained": 40
+        }
+      },
+      "seconds": 72.59109620004892,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.30193512560983327,
+      "path": "train\\0081\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 82,
+      "seed": 710082,
+      "n": 600,
+      "sha256": "d14ae0433427894e2fe0d9e09cc89e32623e2485e5099172a4f982963da81431",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 448,
+          "passed": 302,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 73,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 57,
+          "retained": 40
+        }
+      },
+      "seconds": 68.31870750011876,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.34990142014775205,
+      "path": "train\\0082\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 83,
+      "seed": 710083,
+      "n": 600,
+      "sha256": "125cb94bd63517e48c918d0a5d7df5e427d0d0defa77d47d86ca6a54b0b29ca1",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 328,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 224,
+          "passed": 68,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 128,
+          "passed": 69,
+          "retained": 40
+        }
+      },
+      "seconds": 66.33849180000834,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.31424516633526584,
+      "path": "train\\0083\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 84,
+      "seed": 710084,
+      "n": 600,
+      "sha256": "3238f34a35bf319cc3ee26039ec56388dd25bbd187616ff170f2164ba6e8a71d",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 318,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 62,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 49,
+          "retained": 40
+        }
+      },
+      "seconds": 129.6636540000327,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3388749722007358,
+      "path": "train\\0084\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 85,
+      "seed": 710085,
+      "n": 600,
+      "sha256": "96f72bd84180d29ac0fd9b01ecbad74826a4ed5cbb778592ca80306a766d15ea",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 314,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 65,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 55,
+          "retained": 40
+        }
+      },
+      "seconds": 65.20030430005863,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3111065591322975,
+      "path": "train\\0085\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 86,
+      "seed": 710086,
+      "n": 600,
+      "sha256": "0c60342adacac3d651a24d6ece1c46d9cca2fa7af4406463bfb3920a3b8945a9",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 305,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 320,
+          "passed": 69,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 52,
+          "retained": 40
+        }
+      },
+      "seconds": 146.63562619988807,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3469256502985537,
+      "path": "train\\0086\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 87,
+      "seed": 710087,
+      "n": 600,
+      "sha256": "8a782ea12c172b9111f3d0af9b0aaedea11989ae257d380262eeb7fe45f2919c",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 324,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 64,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 128,
+          "passed": 58,
+          "retained": 40
+        }
+      },
+      "seconds": 133.85910169989802,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.32552811261319925,
+      "path": "train\\0087\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 88,
+      "seed": 710088,
+      "n": 600,
+      "sha256": "248ddb2974f80e95dd5513b58aeaf5eded3aa1b6a80a4410d34f5375499c5338",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 322,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 67,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 55,
+          "retained": 40
+        }
+      },
+      "seconds": 129.68446939997375,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.37881927144889926,
+      "path": "train\\0088\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 89,
+      "seed": 710089,
+      "n": 600,
+      "sha256": "54c567b8d5b24d61a5e2175b89006b4ca77cdcb64739bdd04c41cdcda3b50a54",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 318,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 76,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 47,
+          "retained": 40
+        }
+      },
+      "seconds": 143.89424480008893,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3236653649614648,
+      "path": "train\\0089\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 90,
+      "seed": 710090,
+      "n": 600,
+      "sha256": "8f8cdf734c1e6866673978c659bb46b1201cc94044d4b7692a4a779faf025927",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 318,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 69,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 50,
+          "retained": 40
+        }
+      },
+      "seconds": 140.02153680007905,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.37087309560543424,
+      "path": "train\\0090\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 91,
+      "seed": 710091,
+      "n": 600,
+      "sha256": "cbbe48eabb577073ffa6f96cb7bcf9d6eeabfd15b4a19fc8355b033e308d73e0",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 448,
+          "passed": 304,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 60,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 51,
+          "retained": 40
+        }
+      },
+      "seconds": 130.7432691999711,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3437958150140437,
+      "path": "train\\0091\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 92,
+      "seed": 710092,
+      "n": 600,
+      "sha256": "d3eae6689e82722c5a2dc2c0baed64f90e261098a83c0e61c82e003c5e9583fa",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 448,
+          "passed": 309,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 63,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 46,
+          "retained": 40
+        }
+      },
+      "seconds": 127.41733750002459,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.33255995061280375,
+      "path": "train\\0092\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 93,
+      "seed": 710093,
+      "n": 600,
+      "sha256": "ff767b3d3c74b89a82cca762e6ceea08b013a23aaff09a5ccace022e75866dff",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 322,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 192,
+          "passed": 63,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 55,
+          "retained": 40
+        }
+      },
+      "seconds": 120.02214110014029,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3376994045385042,
+      "path": "train\\0093\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 94,
+      "seed": 710094,
+      "n": 600,
+      "sha256": "ae7b93f692b83caeeaf449473aecdae0db9bb36f32e745daf83e5730aade59f3",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 317,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 72,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 51,
+          "retained": 40
+        }
+      },
+      "seconds": 131.27767320000567,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.351813998799076,
+      "path": "train\\0094\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 95,
+      "seed": 710095,
+      "n": 600,
+      "sha256": "bf06ef25a7395a5313cd059fbf9fba4fe9afb03044f6983ba979b56546ba0f29",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 448,
+          "passed": 313,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 67,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 128,
+          "passed": 56,
+          "retained": 40
+        }
+      },
+      "seconds": 139.82404939993285,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.32300981790160604,
+      "path": "train\\0095\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 96,
+      "seed": 710096,
+      "n": 600,
+      "sha256": "d710820775e62753bd0ef68a3d0d86c4be8c162b61d94b3f414eab3f3940590e",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 448,
+          "passed": 308,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 224,
+          "passed": 66,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 128,
+          "passed": 62,
+          "retained": 40
+        }
+      },
+      "seconds": 126.54831340000965,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3469791870133407,
+      "path": "train\\0096\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 97,
+      "seed": 710097,
+      "n": 600,
+      "sha256": "332341b711333f6e47758efd4a9100d6c95eb2886c35c78845b20b7340a7c32c",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 326,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 67,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 47,
+          "retained": 40
+        }
+      },
+      "seconds": 143.81419710000046,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.35422635253491097,
+      "path": "train\\0097\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 98,
+      "seed": 710098,
+      "n": 600,
+      "sha256": "a58035fc1b67ce552e2a8d7d90318cdbe430a660b94eced5a3ee18f2fd74c463",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 319,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 224,
+          "passed": 65,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 51,
+          "retained": 40
+        }
+      },
+      "seconds": 122.07389190001413,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3190995162100752,
+      "path": "train\\0098\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 99,
+      "seed": 710099,
+      "n": 600,
+      "sha256": "dc6e98cf13a08247aca6cf42f29c5dcd578638a83590441344d2afc438b4e606",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 323,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 66,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 128,
+          "passed": 56,
+          "retained": 40
+        }
+      },
+      "seconds": 151.4228421000298,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3528205708735319,
+      "path": "train\\0099\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 100,
+      "seed": 710100,
+      "n": 600,
+      "sha256": "cce523355befd599a395e68c41f142d329393baabfc58578e5ae8ba9594784b6",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 314,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 69,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 51,
+          "retained": 40
+        }
+      },
+      "seconds": 138.21323319990188,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3465114437905552,
+      "path": "train\\0100\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 101,
+      "seed": 710101,
+      "n": 600,
+      "sha256": "d4f2d577cf9c671bd88bb78984d3816617a659179e426920279547ae10b50531",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 512,
+          "passed": 325,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 67,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 54,
+          "retained": 40
+        }
+      },
+      "seconds": 145.89802159997635,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3656365392893254,
+      "path": "train\\0101\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 102,
+      "seed": 710102,
+      "n": 600,
+      "sha256": "bacdcd48a887efa81dda2ee78b441e6ba04442c69132d21c5e57d3891baffa57",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 448,
+          "passed": 317,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 224,
+          "passed": 61,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 128,
+          "passed": 66,
+          "retained": 40
+        }
+      },
+      "seconds": 126.20886439993046,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3328494235856438,
+      "path": "train\\0102\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 103,
+      "seed": 710103,
+      "n": 600,
+      "sha256": "f00ec47af571db4564a42010978e32251007cc6e3dc64ab2349a9be6a5852479",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 512,
+          "passed": 325,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 320,
+          "passed": 64,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 53,
+          "retained": 40
+        }
+      },
+      "seconds": 154.7229665000923,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.34924068956186954,
+      "path": "train\\0103\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 104,
+      "seed": 710104,
+      "n": 600,
+      "sha256": "9fa628670a7007c4e7f7271dd8710a9716f8e4c9a72b5c73ab44aa52c5717e23",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 326,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 67,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 47,
+          "retained": 40
+        }
+      },
+      "seconds": 130.79455640004016,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3450689342794207,
+      "path": "train\\0104\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 105,
+      "seed": 710105,
+      "n": 600,
+      "sha256": "3d07165ff47457434267bdbfbf74fb57d7ce7ffc104db5967d19a80a9b348e12",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 512,
+          "passed": 333,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 63,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 128,
+          "passed": 65,
+          "retained": 40
+        }
+      },
+      "seconds": 145.45708309998736,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3680383235591852,
+      "path": "train\\0105\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 106,
+      "seed": 710106,
+      "n": 600,
+      "sha256": "15b8088a05fa2ee1eb9f350ced7544f5ae3fff414bd1bcb43265dc2f8436dab5",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 322,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 66,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 46,
+          "retained": 40
+        }
+      },
+      "seconds": 137.62525489996187,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3632523944764414,
+      "path": "train\\0106\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 107,
+      "seed": 710107,
+      "n": 600,
+      "sha256": "cc2bce628763b8514c1d7134f95afc5adb05fe609cda8fa189f901a966d3c29f",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 325,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 70,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 51,
+          "retained": 40
+        }
+      },
+      "seconds": 143.16103339986876,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3315678581684321,
+      "path": "train\\0107\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 108,
+      "seed": 710108,
+      "n": 600,
+      "sha256": "a33c63942ca18726e333325902200eeb23247bec6b6368bf1801a2656e7ae051",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 330,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 69,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 54,
+          "retained": 40
+        }
+      },
+      "seconds": 138.8865904000122,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.32680673139147776,
+      "path": "train\\0108\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 109,
+      "seed": 710109,
+      "n": 600,
+      "sha256": "078fb3c530a979a23fa72f7cedea00ff6907a37e143e3c43361ce6fd9f941933",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 319,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 67,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 43,
+          "retained": 40
+        }
+      },
+      "seconds": 143.2251500999555,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.33773707420743043,
+      "path": "train\\0109\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 110,
+      "seed": 710110,
+      "n": 600,
+      "sha256": "d78b0ec6f7178802eaa5f3f0039c1b273d368bd403fc3697c963a3945785b86e",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 512,
+          "passed": 333,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 68,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 48,
+          "retained": 40
+        }
+      },
+      "seconds": 140.9598739000503,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.33649967352111476,
+      "path": "train\\0110\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 111,
+      "seed": 710111,
+      "n": 600,
+      "sha256": "8546bcf78d041fe1f844b2f59a91a7d7e49cc049d4e1fe31284fa5055ff817a4",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 319,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 320,
+          "passed": 63,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 59,
+          "retained": 40
+        }
+      },
+      "seconds": 150.73784910002723,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.34865230975487266,
+      "path": "train\\0111\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 112,
+      "seed": 710112,
+      "n": 600,
+      "sha256": "c75dfac15e071958d00b25d923ea901d401abf8df7c7172d715eeb95627a07b1",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 321,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 320,
+          "passed": 65,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 60,
+          "retained": 40
+        }
+      },
+      "seconds": 146.51628200011328,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3357169020253764,
+      "path": "train\\0112\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 113,
+      "seed": 710113,
+      "n": 600,
+      "sha256": "9df4174bef3b02c76c876cab557473c876b9eefa76dfefaee8aa42088311bcc5",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 328,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 66,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 47,
+          "retained": 40
+        }
+      },
+      "seconds": 144.056680199923,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.357493802096229,
+      "path": "train\\0113\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 114,
+      "seed": 710114,
+      "n": 600,
+      "sha256": "1d9140e14e43a28c766eb36904451513675bb9ae963dac005beed6bdbcefb06e",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 448,
+          "passed": 319,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 68,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 128,
+          "passed": 56,
+          "retained": 40
+        }
+      },
+      "seconds": 134.8168774000369,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3403695181036624,
+      "path": "train\\0114\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 115,
+      "seed": 710115,
+      "n": 600,
+      "sha256": "64e2f6f734b36b4e298a256e67a7777acab95117f51e965756b14732919525b5",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 512,
+          "passed": 332,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 66,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 54,
+          "retained": 40
+        }
+      },
+      "seconds": 137.3253583998885,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3362612678740216,
+      "path": "train\\0115\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 116,
+      "seed": 710116,
+      "n": 600,
+      "sha256": "d8decef8e8aae266002108a99c57e19fdc29547ac1d00284f1c5e94459378a1e",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 512,
+          "passed": 330,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 68,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 57,
+          "retained": 40
+        }
+      },
+      "seconds": 140.510266300058,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3442145401397049,
+      "path": "train\\0116\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 117,
+      "seed": 710117,
+      "n": 600,
+      "sha256": "70f23f953c4b79540527c9b837de0c4144b84ff8e3b1bcb4f10cfe25edb58288",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 326,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 76,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 128,
+          "passed": 60,
+          "retained": 40
+        }
+      },
+      "seconds": 150.99841230013408,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3424581708463728,
+      "path": "train\\0117\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 118,
+      "seed": 710118,
+      "n": 600,
+      "sha256": "7de780135d06295147dca9a34d5edb51cfbcac2a8aba581a2377f203d6a80970",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 326,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 62,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 48,
+          "retained": 40
+        }
+      },
+      "seconds": 138.68389009987004,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3430506148570062,
+      "path": "train\\0118\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 119,
+      "seed": 710119,
+      "n": 600,
+      "sha256": "4c895e2dd8805183bc8c31ef7d0da0f37522abcb30f1e25e70688b26c24adcb4",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 512,
+          "passed": 313,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 224,
+          "passed": 67,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 128,
+          "passed": 61,
+          "retained": 40
+        }
+      },
+      "seconds": 138.47339789988473,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.35617844464066983,
+      "path": "train\\0119\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 120,
+      "seed": 710120,
+      "n": 600,
+      "sha256": "014444fbe540aa2fa9996abe3aa629eefa830267b8f22bb1d3088690b040cf8c",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 328,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 65,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 128,
+          "passed": 63,
+          "retained": 40
+        }
+      },
+      "seconds": 136.96362600009888,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.34120871316844364,
+      "path": "train\\0120\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 121,
+      "seed": 710121,
+      "n": 600,
+      "sha256": "cf800e99543a6704ec3d948b8b769eb9bfb961d80da3be17a376bae7f9e8e615",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 448,
+          "passed": 318,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 70,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 51,
+          "retained": 40
+        }
+      },
+      "seconds": 131.3788005001843,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.33048834101161617,
+      "path": "train\\0121\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 122,
+      "seed": 710122,
+      "n": 600,
+      "sha256": "bc15dde7cb25324d35c202ecd6b390d4956fa5831aeeb5298819603bd22aea99",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 512,
+          "passed": 325,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 63,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 128,
+          "passed": 55,
+          "retained": 40
+        }
+      },
+      "seconds": 140.98536689998582,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.34030813585926534,
+      "path": "train\\0122\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 123,
+      "seed": 710123,
+      "n": 600,
+      "sha256": "2b41b11a0f71062cdfc01059d2b85ae4799e1a1087c1b78836550dbc77222d16",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 319,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 66,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 47,
+          "retained": 40
+        }
+      },
+      "seconds": 135.22579840011895,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3571835698931914,
+      "path": "train\\0123\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 124,
+      "seed": 710124,
+      "n": 600,
+      "sha256": "6b34c0bd7352a4525ae56387eb558e819648190e930dc75b0715d0488026e2e3",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 448,
+          "passed": 307,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 70,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 47,
+          "retained": 40
+        }
+      },
+      "seconds": 134.75735570001416,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.33306552896044705,
+      "path": "train\\0124\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 125,
+      "seed": 710125,
+      "n": 600,
+      "sha256": "8794f3da4e7196f5bdc2a77e053b3acbed1ee5767646aa3a6ad2f92a223440e7",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 318,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 352,
+          "passed": 66,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 56,
+          "retained": 40
+        }
+      },
+      "seconds": 159.22194910002872,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.34184283813827704,
+      "path": "train\\0125\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 126,
+      "seed": 710126,
+      "n": 600,
+      "sha256": "3fb7ed3c41f6e66eb652f432d095e075b708ea45672a7ebfb7184d2cc5a0891b",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 448,
+          "passed": 306,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 66,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 44,
+          "retained": 40
+        }
+      },
+      "seconds": 144.61134739988483,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3486817566151496,
+      "path": "train\\0126\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 127,
+      "seed": 710127,
+      "n": 600,
+      "sha256": "ce67144e608c409a1e7fbe4eab4a9ec418412fced539efd1af86f41a077b6f03",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 325,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 62,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 128,
+          "passed": 62,
+          "retained": 40
+        }
+      },
+      "seconds": 143.41929520014673,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3407878738866733,
+      "path": "train\\0127\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 128,
+      "seed": 710128,
+      "n": 600,
+      "sha256": "88093138a1efc552110cc66e8ee3415cca97863be82551b6dbe8433ccaddd0f1",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 323,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 224,
+          "passed": 65,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 128,
+          "passed": 60,
+          "retained": 40
+        }
+      },
+      "seconds": 150.67180060013197,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.35210304777592527,
+      "path": "train\\0128\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 129,
+      "seed": 710129,
+      "n": 600,
+      "sha256": "45e2d53558a941dc32d987f571e05a9cfdc04b550b0b175d8a626fa3765bfa72",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 313,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 69,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 50,
+          "retained": 40
+        }
+      },
+      "seconds": 157.9793306000065,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3347800574089829,
+      "path": "train\\0129\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 130,
+      "seed": 710130,
+      "n": 600,
+      "sha256": "4888e0ddb17e70c7f1f14331caf6fa344732e4f96ea67fafac53b4aced47a9cc",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 327,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 64,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 49,
+          "retained": 40
+        }
+      },
+      "seconds": 157.81457069981843,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.34124345340165346,
+      "path": "train\\0130\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 131,
+      "seed": 710131,
+      "n": 600,
+      "sha256": "8314fc4a808b8f72f15fe8fb2fc4bdd88b60229eb1c05235aefe7ace381e2b9c",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 319,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 224,
+          "passed": 70,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 48,
+          "retained": 40
+        }
+      },
+      "seconds": 146.38279479998164,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3667238467745879,
+      "path": "train\\0131\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 132,
+      "seed": 710132,
+      "n": 600,
+      "sha256": "459bfc2a465694a7051b81c897c9a517153d76ee82bf8d4c4fd54e6dcce9f122",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 320,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 66,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 53,
+          "retained": 40
+        }
+      },
+      "seconds": 162.99214960006066,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3332937942360304,
+      "path": "train\\0132\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 133,
+      "seed": 710133,
+      "n": 600,
+      "sha256": "4ecebb74c03840d552b5a0bd7752f33f4380d8f112d959d5693da6f41b7f89af",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 318,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 64,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 54,
+          "retained": 40
+        }
+      },
+      "seconds": 158.4666955000721,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3436837191868481,
+      "path": "train\\0133\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 134,
+      "seed": 710134,
+      "n": 600,
+      "sha256": "0e6f1a2813457dc0475c19ddda56bd1a8d668da0fe90779a3484800a31cbdaff",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 512,
+          "passed": 327,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 352,
+          "passed": 68,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 48,
+          "retained": 40
+        }
+      },
+      "seconds": 179.77258879994042,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3223308881020472,
+      "path": "train\\0134\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 135,
+      "seed": 710135,
+      "n": 600,
+      "sha256": "d55ab41266b0c6e5f2d98f136ce76d1c3bc70e76c981ca440ac7c65f3a37472e",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 323,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 224,
+          "passed": 63,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 128,
+          "passed": 59,
+          "retained": 40
+        }
+      },
+      "seconds": 154.914554100018,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3355075047764503,
+      "path": "train\\0135\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 136,
+      "seed": 710136,
+      "n": 600,
+      "sha256": "e5231e742ef4312d0d30559d09e887aad2ed6e0350ae248845408788d4197f75",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 307,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 60,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 58,
+          "retained": 40
+        }
+      },
+      "seconds": 158.3232990000397,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.31620726419020967,
+      "path": "train\\0136\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 137,
+      "seed": 710137,
+      "n": 600,
+      "sha256": "7b43da9bc265a6399e7ef78df6b474035ca44a996fd1734952e3bb1bdc4fdd13",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 448,
+          "passed": 302,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 224,
+          "passed": 61,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 47,
+          "retained": 40
+        }
+      },
+      "seconds": 140.79913359996863,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.35310388618409916,
+      "path": "train\\0137\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 138,
+      "seed": 710138,
+      "n": 600,
+      "sha256": "4f5b1b6af7b91bf2823ece3bbcff01258bc3a69109adcdac3b0512e18e793d58",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 324,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 74,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 50,
+          "retained": 40
+        }
+      },
+      "seconds": 137.82245639991015,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3625044598689483,
+      "path": "train\\0138\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 139,
+      "seed": 710139,
+      "n": 600,
+      "sha256": "5a847166fe3373b8ab65404b6cb35aa46602137c45ff262d8cf7bda8843a6d81",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 311,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 320,
+          "passed": 67,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 128,
+          "passed": 59,
+          "retained": 40
+        }
+      },
+      "seconds": 184.0039133001119,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3539655662343962,
+      "path": "train\\0139\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 140,
+      "seed": 710140,
+      "n": 600,
+      "sha256": "e3e0ff7b5b1e41d8c5c6fe6d712f54e804906dcad6f3fa6717c0d9d0d4624c5f",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 448,
+          "passed": 308,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 63,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 52,
+          "retained": 40
+        }
+      },
+      "seconds": 127.59760890016332,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.34194014622232866,
+      "path": "train\\0140\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 141,
+      "seed": 710141,
+      "n": 600,
+      "sha256": "20a42253bac0e7748f5042c1125d77758d0bfd320d28f6acc16777d46add1da6",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 448,
+          "passed": 310,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 64,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 46,
+          "retained": 40
+        }
+      },
+      "seconds": 136.22020370000973,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3446111252292681,
+      "path": "train\\0141\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 142,
+      "seed": 710142,
+      "n": 600,
+      "sha256": "73087860334b7e0125d88db966e28d39121dfdd4e11f8ae6f2cd7751a62b8278",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 331,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 224,
+          "passed": 62,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 57,
+          "retained": 40
+        }
+      },
+      "seconds": 122.73692260007374,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3577158235141016,
+      "path": "train\\0142\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 143,
+      "seed": 710143,
+      "n": 600,
+      "sha256": "b7a7beea32d4a9ec6b4196415de4b67d2ef1cb9dec48d9f5f578497045f021e6",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 315,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 65,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 52,
+          "retained": 40
+        }
+      },
+      "seconds": 143.1463663999457,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3218296152677566,
+      "path": "train\\0143\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 144,
+      "seed": 710144,
+      "n": 600,
+      "sha256": "2ec45e0fd830ee1007217a3d03c947443693d0ed2eb83764be9a2fe96208f463",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 448,
+          "passed": 309,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 66,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 49,
+          "retained": 40
+        }
+      },
+      "seconds": 127.42994729988277,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.327750274780507,
+      "path": "train\\0144\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 145,
+      "seed": 710145,
+      "n": 600,
+      "sha256": "8b3481ed8e220d2ab3bb748cab698a04f587243ede0430b8b63a6b9293a45872",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 308,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 224,
+          "passed": 65,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 45,
+          "retained": 40
+        }
+      },
+      "seconds": 128.30766900000162,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3225097940628711,
+      "path": "train\\0145\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 146,
+      "seed": 710146,
+      "n": 600,
+      "sha256": "83e76526011e217bfedcb073338188809e1f240dccc9fb8680c0ecd1aa42c0b9",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 448,
+          "passed": 305,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 63,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 48,
+          "retained": 40
+        }
+      },
+      "seconds": 127.3487324998714,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3376980197114765,
+      "path": "train\\0146\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 147,
+      "seed": 710147,
+      "n": 600,
+      "sha256": "4de923b5617741717ec1aed765484e6deba0edd33ef8d8e908f948146b6457d2",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 512,
+          "passed": 309,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 320,
+          "passed": 69,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 45,
+          "retained": 40
+        }
+      },
+      "seconds": 153.91221510013565,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3347373572350897,
+      "path": "train\\0147\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 148,
+      "seed": 710148,
+      "n": 600,
+      "sha256": "fe80ba5c038ca4ae81ddf5e1a5ad1d47edfc61ae8398642892e78d2790e27a55",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 316,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 73,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 47,
+          "retained": 40
+        }
+      },
+      "seconds": 138.9536852000747,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3292484486456552,
+      "path": "train\\0148\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 149,
+      "seed": 710149,
+      "n": 600,
+      "sha256": "2edabb794e2625367e60ea06aed18078590807cd47df2cfddd72f8b2e6b70543",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 512,
+          "passed": 328,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 65,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 49,
+          "retained": 40
+        }
+      },
+      "seconds": 147.1167752998881,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3547390434196506,
+      "path": "train\\0149\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 150,
+      "seed": 710150,
+      "n": 600,
+      "sha256": "9ce543e92b64071b51163c5917b6c5dc7bae05ba1f457f444ca0ddb8aa07cb56",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 328,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 73,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 47,
+          "retained": 40
+        }
+      },
+      "seconds": 129.87286340002902,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.32938425823125833,
+      "path": "train\\0150\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 151,
+      "seed": 710151,
+      "n": 600,
+      "sha256": "5b8bcb0d37eda6b856b4dc02b76d7b1e552881a962ecbfd1b22f5923f7536ea6",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 448,
+          "passed": 310,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 70,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 54,
+          "retained": 40
+        }
+      },
+      "seconds": 132.77891430002637,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.36019007304135137,
+      "path": "train\\0151\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 152,
+      "seed": 710152,
+      "n": 600,
+      "sha256": "96679c58f28d6ac95fe4efecf8022919b0970f131168c0befca80e5f74b1b024",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 512,
+          "passed": 334,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 66,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 128,
+          "passed": 58,
+          "retained": 40
+        }
+      },
+      "seconds": 149.97955169994384,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3329355282254275,
+      "path": "train\\0152\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 153,
+      "seed": 710153,
+      "n": 600,
+      "sha256": "27bceeacdc6afd4d928073b9a2cdf9318da882ac7fb7f6550d7a8582c87527f4",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 317,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 352,
+          "passed": 72,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 62,
+          "retained": 40
+        }
+      },
+      "seconds": 160.53879999998026,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.34765179944972907,
+      "path": "train\\0153\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 154,
+      "seed": 710154,
+      "n": 600,
+      "sha256": "915ba82402f6cad86a11a3eff3504107066894f6040f2fa3fa62b71d99bdcb0b",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 448,
+          "passed": 318,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 71,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 52,
+          "retained": 40
+        }
+      },
+      "seconds": 127.43946089991368,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.35453909444898607,
+      "path": "train\\0154\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 155,
+      "seed": 710155,
+      "n": 600,
+      "sha256": "37825bbafb1333a3c078a6a001669eaa9739f7f81a2ae7d6a518c37979d54a66",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 448,
+          "passed": 306,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 72,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 55,
+          "retained": 40
+        }
+      },
+      "seconds": 141.0727081000805,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3441257871736478,
+      "path": "train\\0155\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 156,
+      "seed": 710156,
+      "n": 600,
+      "sha256": "b4198123b9dd5c1432e469d4a236f15f3614b52ca3897ef9245a829def07b928",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 319,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 224,
+          "passed": 60,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 54,
+          "retained": 40
+        }
+      },
+      "seconds": 123.3139821998775,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3519658459971947,
+      "path": "train\\0156\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 157,
+      "seed": 710157,
+      "n": 600,
+      "sha256": "57e7fa3b5f9b315ec7500c731a9942b32eceb974cf17599467cf334b39c72126",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 512,
+          "passed": 329,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 66,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 52,
+          "retained": 40
+        }
+      },
+      "seconds": 138.69470629980788,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3319045392877311,
+      "path": "train\\0157\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 158,
+      "seed": 710158,
+      "n": 600,
+      "sha256": "3a60389ed9541f0c20aece92843c380fc8f8fd93db5d3fc09d837fe3e7459894",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 312,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 192,
+          "passed": 65,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 128,
+          "passed": 62,
+          "retained": 40
+        }
+      },
+      "seconds": 122.73319349996746,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3574829264463665,
+      "path": "train\\0158\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 159,
+      "seed": 710159,
+      "n": 600,
+      "sha256": "2ca0143cb782763354feda0af78b5da00b178729a7259aef5f39e8d6b79e3ce1",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 318,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 68,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 50,
+          "retained": 40
+        }
+      },
+      "seconds": 145.1944305000361,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3365294726384669,
+      "path": "train\\0159\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 160,
+      "seed": 710160,
+      "n": 600,
+      "sha256": "608014daca14c860814637a2ca21a85da7284177cd14bf44f8d097b2d7379ed1",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 320,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 67,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 128,
+          "passed": 62,
+          "retained": 40
+        }
+      },
+      "seconds": 139.06993940006942,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.35886263959483417,
+      "path": "train\\0160\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 161,
+      "seed": 710161,
+      "n": 600,
+      "sha256": "b847831c53e5b027fed78ad1738aedecc476f53ab8023083c54dea31ac265a28",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 314,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 63,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 53,
+          "retained": 40
+        }
+      },
+      "seconds": 136.56168169993907,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.34318805448696194,
+      "path": "train\\0161\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 162,
+      "seed": 710162,
+      "n": 600,
+      "sha256": "b8c09752ce5cfd9928192f933e40d11278e4c4d6ac3ef5758c2f6f14f5a07efc",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 316,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 320,
+          "passed": 65,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 51,
+          "retained": 40
+        }
+      },
+      "seconds": 145.08451069984585,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3707599080951093,
+      "path": "train\\0162\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 163,
+      "seed": 710163,
+      "n": 600,
+      "sha256": "b4ab2cee4e13ff0e08e831cc585b8a1446eb2bcc7ebf0431a090fa18db284f90",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 448,
+          "passed": 306,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 320,
+          "passed": 70,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 48,
+          "retained": 40
+        }
+      },
+      "seconds": 148.87723220000044,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3509922650544935,
+      "path": "train\\0163\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 164,
+      "seed": 710164,
+      "n": 600,
+      "sha256": "2644da447bf1d978697e1df65b3a93ad307b811ca44916775ec22fea3de5f587",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 311,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 320,
+          "passed": 65,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 49,
+          "retained": 40
+        }
+      },
+      "seconds": 146.01604519993998,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.2952757516143942,
+      "path": "train\\0164\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 165,
+      "seed": 710165,
+      "n": 600,
+      "sha256": "e6a283aae46dddef2aeb82dfd9c7a0f29c8b2b97c3706e0a714dfdfbbff866fb",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 448,
+          "passed": 318,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 72,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 59,
+          "retained": 40
+        }
+      },
+      "seconds": 140.95087320008315,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.33397026864363577,
+      "path": "train\\0165\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 166,
+      "seed": 710166,
+      "n": 600,
+      "sha256": "290facde1d0d11d35a837423a7fa02e89e95a7b9e7d23ca883159d1cbfc336bd",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 311,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 288,
+          "passed": 72,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 47,
+          "retained": 40
+        }
+      },
+      "seconds": 148.2968857001979,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3436386897073051,
+      "path": "train\\0166\\expert.npz"
+    },
+    {
+      "split": "train",
+      "index": 167,
+      "seed": 710167,
+      "n": 600,
+      "sha256": "fc54c211e871fee44d59f17abc61431418af0c203cc5705e755648ce5c86119f",
+      "generator": "4d0c30f64cc0025afa1ea47e6e12514c794eeaaa8f1a04e534f5ad4b89c398c1",
+      "counts": {
+        "single": {
+          "attempted": 480,
+          "passed": 319,
+          "retained": 300
+        },
+        "linked": {
+          "attempted": 256,
+          "passed": 65,
+          "retained": 60
+        },
+        "uturn": {
+          "attempted": 96,
+          "passed": 57,
+          "retained": 40
+        }
+      },
+      "seconds": 143.08237109985203,
+      "physics": "MuJoCo MJX free flight with swept geometry",
+      "dt": 0.004,
+      "mean_miss_m": 0.3442437588098495,
+      "path": "train\\0167\\expert.npz"
+    }
+  ]
+}

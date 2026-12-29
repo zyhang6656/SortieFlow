@@ -1,0 +1,163 @@
+<mujoco model="px4_plane_native_surfaces">
+  <compiler angle="radian" autolimits="true" meshdir="meshes"/>
+  <!-- 0.05 s profile: requires Python linear_implicit aerodynamic integration. -->
+  <option timestep="0.05" gravity="0 0 -9.8066" integrator="Euler"/>
+
+  <visual>
+    <global azimuth="135" elevation="-18"/>
+    <headlight ambient="0.15 0.15 0.15" diffuse="0.62 0.62 0.62" specular="0.12 0.12 0.12"/>
+  </visual>
+
+  <asset>
+    <texture name="ground_checker" type="2d" builtin="checker"
+             rgb1="0.18 0.18 0.18" rgb2="0.82 0.82 0.82" width="512" height="512"/>
+    <material name="ground_mat" texture="ground_checker" texuniform="true"/>
+    <material name="darkgrey" rgba="0.175 0.175 0.175 1" specular="0.175"/>
+    <material name="blue" rgba="0 0 1 1" specular="0.1"/>
+    <material name="black" rgba="0 0 0 1" specular="0.1"/>
+
+    <!-- These OBJ files are deterministic conversions of the exact PX4 DAE files. -->
+    <mesh name="body_mesh" file="body.obj"/>
+    <mesh name="left_aileron_mesh" file="left_aileron.obj"/>
+    <mesh name="right_aileron_mesh" file="right_aileron.obj"/>
+    <mesh name="left_flap_mesh" file="left_flap.obj"/>
+    <mesh name="right_flap_mesh" file="right_flap.obj"/>
+    <mesh name="elevators_mesh" file="elevators.obj"/>
+    <mesh name="rudder_mesh" file="rudder.obj"/>
+    <mesh name="prop_mesh" file="iris_prop_ccw.obj"/>
+  </asset>
+
+  <default>
+    <geom friction="1 0.005 0.0001"/>
+    <default class="visual">
+      <geom contype="0" conaffinity="0" group="1"/>
+    </default>
+  </default>
+
+  <worldbody>
+    <!-- Rendering-only lighting; no physical effect. -->
+    <light name="sun_key" directional="true" pos="-4 -6 14" dir="0.35 0.25 -1"
+           diffuse="0.95 0.92 0.86" specular="0.32 0.32 0.32"/>
+    <light name="fill" directional="true" pos="3 7 6" dir="-0.2 -0.7 -0.4"
+           diffuse="0.28 0.34 0.48" specular="0.10 0.12 0.16"/>
+    <geom name="ground" type="plane" size="200 200 0.1" material="ground_mat"/>
+
+    <!-- SDF model pose: 0 0 0.246 0 0 0 -->
+    <body name="base_link" pos="0 0 0.246">
+      <freejoint name="base_free"/>
+      <inertial pos="0 0 0" mass="1.5" diaginertia="0.197563 0.1458929 0.1477"/>
+
+      <!-- SDF collision box size 0.47 0.47 0.11; MJCF uses half-sizes. -->
+      <geom name="base_link_collision" type="box" pos="0 0 -0.07" size="0.235 0.235 0.055" rgba="0 0 0 0"/>
+      <geom name="base_link_visual" class="visual" type="mesh" mesh="body_mesh"
+            pos="0.07 0 -0.08" material="darkgrey"/>
+
+      <!-- plane/imu_link: zero-range revolute in SDF; welded is the exact rigid kinematic result. -->
+      <body name="plane/imu_link" pos="0 0 0">
+        <inertial pos="0 0 0" mass="0.015" diaginertia="1e-5 1e-5 1e-5"/>
+        <site name="imu_site" pos="0 0 0" size="0.002" rgba="0 0 0 0"/>
+      </body>
+
+      <!-- Included airspeed model, fixed joint to base_link. -->
+      <body name="airspeed::link" pos="0 0 0">
+        <inertial pos="0 0 0" mass="0.015" diaginertia="1e-5 1e-5 1e-5"/>
+        <geom name="airspeed_visual" class="visual" type="cylinder" pos="0 0 0"
+              size="0.004 0.04" euler="0 1.57 0" material="black"/>
+        <site name="airspeed_site" pos="0 0 0" size="0.002" rgba="0 0 0 0"/>
+      </body>
+
+      <!-- Included GPS model, fixed joint to base_link. -->
+      <body name="gps::link" pos="0 0 0">
+        <inertial pos="0 0 0" mass="0.015" diaginertia="1e-5 1e-5 1e-5"/>
+        <geom name="gps_visual" class="visual" type="cylinder" size="0.01 0.001" material="black"/>
+        <site name="gps_site" pos="0 0 0" size="0.002" rgba="0 0 0 0"/>
+      </body>
+
+      <!-- rotor_puller link pose: 0.3 0 0 0 1.57 0. -->
+      <body name="rotor_puller" pos="0.3 0 0" euler="0 1.57 0">
+        <inertial pos="0 0 0" mass="0.005"
+                  diaginertia="9.75e-7 0.000166704 0.000167604"/>
+        <!-- SDF axis is parent-model +X (use_parent_model_frame=1).  MJCF axes are
+             expressed in the child body frame, hence Ry(1.57)^T*[1,0,0]. -->
+        <joint name="rotor_puller_joint" type="hinge" axis="0.0007963267107332633 0 0.9999996829318346" limited="false" damping="0"/>
+        <geom name="rotor_puller_collision" type="cylinder" size="0.1 0.0025" rgba="0 0 0 0"/>
+        <geom name="rotor_puller_visual" class="visual" type="mesh" mesh="prop_mesh"
+              pos="0 0 -0.09" material="blue"/>
+      </body>
+
+      <!-- Control-surface body frames are placed at the SDF joint anchors.
+           Inertial/visual offsets below preserve each original link-frame pose exactly. -->
+      <body name="left_elevon" pos="-0.07 0.4 0.08">
+        <inertial pos="0.07 -0.1 -0.08" mass="1e-8" diaginertia="1e-6 1e-6 1e-6"/>
+        <joint name="left_elevon_joint" type="hinge" axis="0 1 0" range="-0.53 0.53" damping="1"/>
+        <geom name="left_elevon_visual" class="visual" type="mesh" mesh="left_aileron_mesh"
+              pos="0.14 -0.4 -0.16" material="blue"/>
+      </body>
+
+      <body name="right_elevon" pos="-0.07 -0.4 0.08">
+        <inertial pos="0.07 0.1 -0.08" mass="1e-8" diaginertia="1e-6 1e-6 1e-6"/>
+        <joint name="right_elevon_joint" type="hinge" axis="0 1 0" range="-0.53 0.53" damping="1"/>
+        <geom name="right_elevon_visual" class="visual" type="mesh" mesh="right_aileron_mesh"
+              pos="0.14 0.4 -0.16" material="blue"/>
+      </body>
+
+      <body name="left_flap" pos="-0.07 0.2 0.08">
+        <inertial pos="0.07 -0.05 -0.08" mass="1e-8" diaginertia="1e-6 1e-6 1e-6"/>
+        <joint name="left_flap_joint" type="hinge" axis="0 1 0" range="-0.53 0.53" damping="1"/>
+        <geom name="left_flap_visual" class="visual" type="mesh" mesh="left_flap_mesh"
+              pos="0.14 -0.2 -0.16" material="blue"/>
+      </body>
+
+      <body name="right_flap" pos="-0.07 -0.2 0.08">
+        <inertial pos="0.07 0.05 -0.08" mass="1e-8" diaginertia="1e-6 1e-6 1e-6"/>
+        <joint name="right_flap_joint" type="hinge" axis="0 1 0" range="-0.53 0.53" damping="1"/>
+        <geom name="right_flap_visual" class="visual" type="mesh" mesh="right_flap_mesh"
+              pos="0.14 0.2 -0.16" material="blue"/>
+      </body>
+
+      <body name="elevator" pos="-0.5 0 0">
+        <inertial pos="0 0 0" mass="1e-8" diaginertia="1e-6 1e-6 1e-6"/>
+        <joint name="elevator_joint" type="hinge" axis="0 1 0" range="-0.53 0.53" damping="1"/>
+        <geom name="elevator_visual" class="visual" type="mesh" mesh="elevators_mesh"
+              pos="0.57 0 -0.08" material="blue"/>
+      </body>
+
+      <body name="rudder" pos="-0.5 0 0.05">
+        <inertial pos="0 0 0" mass="1e-8" diaginertia="1e-6 1e-6 1e-6"/>
+        <joint name="rudder_joint" type="hinge" axis="0 0 1" range="-0.53 0.53" damping="1"/>
+        <geom name="rudder_visual" class="visual" type="mesh" mesh="rudder_mesh"
+              pos="0.57 0 -0.13" material="blue"/>
+      </body>
+    </body>
+  </worldbody>
+
+  <!-- Native surface actuation. Unified aileron remains one logical command,
+       while the two physical elevons use independent MuJoCo actuators, matching
+       the original PX4/Gazebo two-channel surface structure. -->
+  <actuator>
+    <!-- Both actuators receive the same logical aileron command. Opposite gear
+         signs produce left=-aileron and right=+aileron without a soft equality. -->
+    <position name="left_aileron" joint="left_elevon_joint" gear="-1" kp="20"
+              ctrllimited="true" ctrlrange="-0.53 0.53"/>
+    <position name="right_aileron" joint="right_elevon_joint" gear="1" kp="20"
+              ctrllimited="true" ctrlrange="-0.53 0.53"/>
+    <position name="elevator" joint="elevator_joint" kp="20"
+              ctrllimited="true" ctrlrange="-0.53 0.53"/>
+    <position name="rudder" joint="rudder_joint" kp="20"
+              ctrllimited="true" ctrlrange="-0.53 0.53"/>
+
+    <!-- The motor model reads throttle from data.ctrl[4]. -->
+    <general name="throttle" joint="rotor_puller_joint"
+             ctrllimited="true" ctrlrange="0 1"
+             gaintype="fixed" gainprm="0 0 0" biastype="none" dyntype="none"/>
+  </actuator>
+
+  <!-- Ideal state sensors. -->
+  <sensor>
+    <gyro name="imu_gyro_ideal" site="imu_site"/>
+    <accelerometer name="imu_accel_ideal" site="imu_site"/>
+    <framepos name="groundtruth_pos" objtype="body" objname="base_link"/>
+    <framequat name="groundtruth_quat" objtype="body" objname="base_link"/>
+  </sensor>
+</mujoco>
+

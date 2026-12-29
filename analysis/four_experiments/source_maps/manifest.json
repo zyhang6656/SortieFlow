@@ -1,0 +1,72 @@
+[
+  {
+    "seed": 4100,
+    "split": "test",
+    "path": "maps/4100.json",
+    "sha256": "8d210bec76070794d4d2e8c8a468590f277fed214c62d624ab82ffe753c93823",
+    "buildings": 54
+  },
+  {
+    "seed": 4101,
+    "split": "test",
+    "path": "maps/4101.json",
+    "sha256": "3617b6a9b7790756d09063aacf46effb1b3c5c45ec4bcd50747221817776345f",
+    "buildings": 54
+  },
+  {
+    "seed": 4102,
+    "split": "test",
+    "path": "maps/4102.json",
+    "sha256": "ae9384f2ae45c9e1280f9de05e3ffdc4fb706da0b6a8521222c8787fbeb9c584",
+    "buildings": 53
+  },
+  {
+    "seed": 4103,
+    "split": "test",
+    "path": "maps/4103.json",
+    "sha256": "5c4e69c057365a9d19586aef16e75e2d9edb870354b0797649cb8ee25abbd82f",
+    "buildings": 53
+  },
+  {
+    "seed": 4104,
+    "split": "test",
+    "path": "maps/4104.json",
+    "sha256": "b895b9efb1c16ae659fa184ea1fb750e9946156ebcbd33524dfdf119565f248e",
+    "buildings": 53
+  },
+  {
+    "seed": 4105,
+    "split": "test",
+    "path": "maps/4105.json",
+    "sha256": "56f889425b314e1d3b0deb2e66372742509e9a8238a84e4de160e61bb576a1c8",
+    "buildings": 54
+  },
+  {
+    "seed": 4106,
+    "split": "test",
+    "path": "maps/4106.json",
+    "sha256": "3af3a4d4dfe99ffb787516b3f793ff8077afa242e1bec222f52ba935f384c349",
+    "buildings": 54
+  },
+  {
+    "seed": 4107,
+    "split": "test",
+    "path": "maps/4107.json",
+    "sha256": "7d3f3625cda1480510783bfc019d378569096e1591095fbdd2ce23d5d352b6a9",
+    "buildings": 54
+  },
+  {
+    "seed": 4108,
+    "split": "test",
+    "path": "maps/4108.json",
+    "sha256": "70f0c31d9dfe45c6113620880fbad8cc5c78d29c2c1a32372ec3b88e9791e62a",
+    "buildings": 54
+  },
+  {
+    "seed": 4109,
+    "split": "test",
+    "path": "maps/4109.json",
+    "sha256": "21699c01d9b642d298ee8b15d26e330f8a630e988467b5b825c0c33d208010c8",
+    "buildings": 53
+  }
+]
